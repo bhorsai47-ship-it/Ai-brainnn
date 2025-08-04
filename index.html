@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Organizational Brain</title>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-auth-compat.js"></script>
+  <script src="firebase-config.js"></script>
+</head>
+<body>
+  <h1>Welcome to AI Organizational Brain</h1>
+  <button onclick="googleLogin()">Sign in with Google</button>
+  <script>
+    function googleLogin() {
+      const provider = new firebase.auth.GoogleAuthProvider();
+      firebase.auth().signInWithPopup(provider)
+        .then(result => {
+          window.location.href = "dashboard.html";
+        })
+        .catch(console.error);
+    }
+  </script>
+</body>
+</html>

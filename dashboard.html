@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard - AI Brain</title>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-storage-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-firestore-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="app.js"></script>
+</head>
+<body>
+  <h2>Upload Document</h2>
+  <input type="file" id="fileInput">
+  <button onclick="uploadDoc()">Upload</button>
+
+  <h2>Ask AI</h2>
+  <input type="text" id="question" placeholder="Ask something...">
+  <button onclick="askAI()">Ask</button>
+  <p id="answerBox"></p>
+</body>
+</html>
